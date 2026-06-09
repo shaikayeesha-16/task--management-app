@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYEESHA TASK APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AYEESHA TASK APP</h1>
+
+    <h2>Register User</h2>
+
+    <input type="text" id="name" placeholder="Name">
+
+    <input type="email" id="email" placeholder="Email">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="registerUser()">
+        Register
+    </button>
+    <h2>Login User</h2>
+
+<input type="email" id="loginEmail" placeholder="Email">
+
+<input type="password" id="loginPassword" placeholder="Password">
+
+<button onclick="loginUser()">
+    Login
+</button>
+
+    <hr>
+
+    <h2>Add Task</h2>
+
+    <input type="text" id="title" placeholder="Enter Task Title">
+
+    <input type="text" id="description" placeholder="Enter Task Description">
+
+    <button onclick="addTask()">
+        Add Task
+    </button>
+
+    <h2>Your Tasks</h2>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
